@@ -1,0 +1,14 @@
+KOTZA 6 — Bilan V43 — 29/12/2026
+Base : V42 (empreinte SHA-256 conforme au manifeste), conservée exactement.
+12 pages imprimées effectivement améliorées : 657–668.
+- 11 pages : zones de texte sélectionnées recomposées en caractères vectoriels ; couleurs, gras et italiques respectés et valeurs transcrites sur les scans. Nettoyage des zones périphériques sur 12 pages.
+- Page 660 : marges nettoyées et OCR des 11 réponses du quiz 33 rétabli à partir du corrigé imprimé à l'envers, sans changer l'orientation d'origine.
+- Pages 662–663 : repères et valeurs des schémas réindexés en texte invisible (BP, Fo, Fr, Fh, 5/6/8 bar, 2,5 bar et 6,5 bar), sans retoucher les pixels. Autres diagrammes et tableaux conservés.
+- Les valeurs des exemples 75%, 66%, 24 fois par seconde, 25/50/75/100%, HMT 8 - 5 = 3 bar, 45/60/90/120 secondes, bornes 0/110/220 V, contact L-M/L-S et délai de 4 à 6 mn sont vérifiées sur les scans, non inventées.
+- 690 pages, 436 signets et 709 liens internes exactement conservés ; texte extrait des 678 pages non modifiées identique à V42. Aucun pixel modifié hors des zones définies (contrôle à 1,7x), illustrations et tableaux protégés pixel par pixel. Contrôle visuel des 12 pages effectué.
+- Corrections locales seulement : certains textes restants ne sont pas vectorisés ; légère inclinaison d'origine et résidus d'ombre près des onglets couleur conservés pour éviter tout rognage. Le haut de la page 665 est très proche du bord mais le texte demeure lisible.
+- Scans à refaire : 49, 82, 250, 258, 260. Aucun nouveau rescan indispensable confirmé sur ce lot.
+- Suite : reprendre à la page 669 ; éviter de retraiter les zones validées.
+V43 : 563182953 octets ; ajout incrémental réversible de 2047754 octets.
+SHA-256 V43 : 18f0556d76694488b963c903035d5492b394d5230d6e3ea1fd949a1530e78c6f
+Réassemblage : 7 parties V37 + 08 V38 + 09 V39 + 10 V40 + 11 V41 + 12 V42 + 13 V43. Concaténation des 13 parties vérifiée intégralement par empreinte SHA-256.

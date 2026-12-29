@@ -1,0 +1,12 @@
+KOTZA 6 — Bilan V41 — 29/12/2026
+Base : V40 reconstituée, SHA-256 conforme au manifeste.
+4 pages imprimées effectivement améliorées : 645–648 (moteurs Dahlander et relais anti-vrille).
+- Paragraphes pâles ou légèrement inclinés recomposés en caractères vectoriels ; gras, italiques et couleurs techniques conservés. Repères du circuit et des borniers transcrits depuis le scan en OCR invisible, sans redessiner.
+- Pages 646 et 647 : les 15 mesures de chacun des deux tableaux de résistances ont été réindexées et contrôlées cellule par cellule : 36 Ω (3), 72 Ω (3), 108 Ω (6), 144 Ω (3). Les tableaux visibles sont inchangés.
+- Repères électriques et valeurs (3 x 380 V, 960 tr/mn, temporisation 3 secondes, contacts PV, GV1, GV2 et R) contrôlés visuellement sur les scans. Aucun chiffre inventé ni contenu technique corrigé par interprétation.
+- 690 pages, 436 signets et 709 liens internes exactement conservés ; texte extrait des 686 pages non modifiées identique à V40. Aucun pixel modifié hors des zones textuelles explicitement traitées ; schémas, tableaux et borniers protégés pixel par pixel à 1,7x. Contrôle visuel des quatre pages réalisé. Titres, pieds de page et certaines ombres périphériques restent issus du scan.
+- Scans à refaire : 49, 82, 250, 258, 260 (aucun nouveau défaut imposant un rescan détecté lors de cette passe).
+- Suite : inspecter les pages 649 et suivantes ; ne pas retraiter 630–648 sans défaut confirmé.
+V41 : 559 242 798 octets, ajout incrémental réversible de 2 279 473 octets, V40 conservée intégralement.
+SHA-256 V41 : b34826ac98d7cffca8aa42015ae9b31615bcbc4ba3bf993595ef06a54308d018
+Réassemblage : 7 parties V37 + 08 V38 + 09 V39 + 10 V40 + 11 V41. Manifeste, script et comparaisons fournis.

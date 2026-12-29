@@ -1,0 +1,8 @@
+*.pdf
+*.bin
+*.tmp
+__pycache__/
+.venv/
+input/
+inspect/
+test_reassembly/

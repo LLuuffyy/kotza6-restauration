@@ -1,0 +1,116 @@
+{
+  "pdf": "KOTZA_6_001-689_V42.pdf",
+  "size": 561135199,
+  "sha256": "cda5844a4c9053e3d31b3d8216eb0803a365d27b9e4e638a0609c5c927029a36",
+  "v41_sha256": "b34826ac98d7cffca8aa42015ae9b31615bcbc4ba3bf993595ef06a54308d018",
+  "v41_size": 559242798,
+  "parts": [
+    {
+      "name": "KOTZA6_V37_PARTIE_01.bin",
+      "size": 90000000,
+      "sha256": "eec2703031e9abc401a72b574ba133b49e6466fff95b468807a9ab980ef1842b"
+    },
+    {
+      "name": "KOTZA6_V37_PARTIE_02.bin",
+      "size": 90000000,
+      "sha256": "7dd81d999fc614893177b9fc67c279f12f90fe878c5a1c496c4f16254d5bdb78"
+    },
+    {
+      "name": "KOTZA6_V37_PARTIE_03.bin",
+      "size": 90000000,
+      "sha256": "6a58fa19d44bd501313218598feebde8c816f0d45dd7722080db413a31587316"
+    },
+    {
+      "name": "KOTZA6_V37_PARTIE_04.bin",
+      "size": 90000000,
+      "sha256": "c3e9d2b4cb42861eff580d101f293e67180823bb3ed47237d645e26973cbbe5f"
+    },
+    {
+      "name": "KOTZA6_V37_PARTIE_05.bin",
+      "size": 90000000,
+      "sha256": "1190a41c084280e5cd358d372e77a821b4add07ca79c5d6ae1e7a12e967e9af9"
+    },
+    {
+      "name": "KOTZA6_V37_PARTIE_06.bin",
+      "size": 90000000,
+      "sha256": "b9e9342c299b78c8083ef5c9cb5ff6e093aeba5ffeed1c4337a826c25a82891c"
+    },
+    {
+      "name": "KOTZA6_V37_PARTIE_07.bin",
+      "size": 10364714,
+      "sha256": "91c867470a269a49a972ba77673b35a19ee8760c64645a7913fab82525e5aa1a"
+    },
+    {
+      "name": "KOTZA6_V38_PARTIE_08.bin",
+      "size": 2155196,
+      "sha256": "99d4b9baaf21eb0620a9a7b61e302d662337f9b4a7fa1e658414305d0fbc192f"
+    },
+    {
+      "name": "KOTZA6_V39_PARTIE_09.bin",
+      "size": 2190648,
+      "sha256": "c30fb1c3e5e67e313adff7715c9739217d2b9bf944879219756ae491120da31d"
+    },
+    {
+      "name": "KOTZA6_V40_PARTIE_10.bin",
+      "size": 2252767,
+      "sha256": "21bc46f5bcbe12fb0d26f199ed1eb00ef84cfa8fc726d9fa83e96d807135fcdf"
+    },
+    {
+      "name": "KOTZA6_V41_PARTIE_11.bin",
+      "size": 2279473,
+      "sha256": "816d4927da3da86f5cbced5accc1278fb9972d4eb4470ed8d0ec2ec5573f8fde"
+    },
+    {
+      "name": "KOTZA6_V42_PARTIE_12.bin",
+      "size": 1892401,
+      "sha256": "296a85ecfd33ba1c0f565dbbf7dfcdbe7c6cd3d51af4b531352245556e7dd45e"
+    }
+  ],
+  "pages": 690,
+  "signets": 436,
+  "liens": 709,
+  "pages_modifiees": [
+    649,
+    650,
+    651,
+    652,
+    653,
+    654,
+    655,
+    656
+  ],
+  "controle": {
+    "649": {
+      "pixels_modifies": 109974,
+      "pixels_modifies_hors_zones": 0
+    },
+    "650": {
+      "pixels_modifies": 151425,
+      "pixels_modifies_hors_zones": 0
+    },
+    "651": {
+      "pixels_modifies": 38068,
+      "pixels_modifies_hors_zones": 0
+    },
+    "652": {
+      "pixels_modifies": 68677,
+      "pixels_modifies_hors_zones": 0
+    },
+    "653": {
+      "pixels_modifies": 99850,
+      "pixels_modifies_hors_zones": 0
+    },
+    "654": {
+      "pixels_modifies": 124243,
+      "pixels_modifies_hors_zones": 0
+    },
+    "655": {
+      "pixels_modifies": 149084,
+      "pixels_modifies_hors_zones": 0
+    },
+    "656": {
+      "pixels_modifies": 164992,
+      "pixels_modifies_hors_zones": 0
+    }
+  }
+}

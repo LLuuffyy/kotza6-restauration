@@ -1,0 +1,13 @@
+KOTZA 6 — Bilan V42 — 29/12/2026
+Base : V41 conservée exactement, SHA-256 conforme au manifeste.
+8 pages imprimées effectivement améliorées : 649–656.
+- 6 pages (649, 650, 653–656) : paragraphes sélectionnés recomposés en caractères vectoriels ; couleurs, gras et italiques respectés, texte transcrit depuis les scans. Nettoyage des zones périphériques sur les huit pages.
+- 2 pages (651–652) : nettoyage des marges et remise en état de l'OCR des corrigés imprimés à l'envers ; orientation volontaire d'origine conservée. Le tableau de réponse de l'exercice 150 est également réindexé. Les tableaux et schémas sont visuellement inchangés.
+- Valeurs vérifiées sur les scans : 16,7%, 33%, 50%, 67%, 83%, 100%, contacts 5-6/5-9, PV, GV1, GV2, RD, temporisations et repères des culasses. Les valeurs techniques imprimées sont conservées sans extrapolation.
+- 690 pages (couverture incluse), 436 signets et 709 liens identiques. Texte extrait des 682 pages non modifiées identique à V41. Aucun pixel modifié hors des zones définies (contrôle à 1,7x), schémas et tableaux protégés. Comparaison visuelle effectuée pour chaque page.
+- Corrections locales seulement : certains textes restants ne sont pas vectorisés, les tableaux légèrement inclinés restent issus du scan pour éviter un traitement destructif. Des résidus d'ombre subsistent aux bords des onglets couleur.
+- Scans à refaire : 49, 82, 250, 258, 260 ; aucun nouveau rescan indispensable confirmé sur ce lot.
+- Suite : reprendre à la page 657, éviter de retraiter les zones déjà validées. Objectif des prochaines passes : 8 à 12 pages selon les contrôles.
+V42 : 561135199 octets ; ajout incrémental réversible de 1892401 octets.
+SHA-256 V42 : cda5844a4c9053e3d31b3d8216eb0803a365d27b9e4e638a0609c5c927029a36
+Réassemblage : 7 parties V37 + 08 V38 + 09 V39 + 10 V40 + 11 V41 + 12 V42.
